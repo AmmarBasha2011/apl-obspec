@@ -3,7 +3,7 @@
  "package": "obspec",
  "version": "1.0.0",
  "title": "مكتبة obspec للغة APL",
- "description": "مكتبة obspec للغة APL. كلمات عربية للغة APL تلف حزمة obspec.",
+ "description": "تعريفات واجهات التخزين الكائني بأسماء عربية: الأخطاء والبروتوكولات.",
  "entry": "obspec_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
